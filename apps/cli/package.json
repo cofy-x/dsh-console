@@ -87,7 +87,7 @@
     "ink-gradient": "^3.0.0",
     "ink-spinner": "^5.0.0",
     "lowlight": "^3.3.0",
-    "minimatch": "^11.0.9",
+    "minimatch": "^11.0.10",
     "mnemonist": "^0.40.3",
     "react": "^19.2.8",
     "semver": "^7.8.5",
